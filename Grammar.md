@@ -10,7 +10,7 @@ Key Non-Terminals:
 
 Literals:
 - STRING: `"..."`
-- NUMBER: digits (floats not interpreted yet)
+- NUMBER: digits & floats
 - BOOLEAN: `true` / `false`
 
 Friend syntax:
