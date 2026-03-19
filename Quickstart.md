@@ -12,6 +12,10 @@ Run:
 ```
 ./build/ez_main examples/hello.ez --run
 ```
+CI-safe/non-interactive run:
+```
+./build/ez_main examples/hello.ez --run --no-env --non-interactive
+```
 Output (quiet):
 ```
 Hello EZ
@@ -40,9 +44,30 @@ Verbose:
 ./build/ez_main examples/demo.ez --build --run --verbose
 ```
 
-## 4. Explore verbose mode
+## 4. Try the C/native backend
+Generate C:
+```
+./build/ez_main examples/math.ez --emit-c
+```
+Build native:
+```
+./build/ez_main examples/math.ez --build-native
+```
+Run native:
+```
+./build/ez_main examples/math.ez --run-native
+```
+
+Compare interpreter vs compiled-native outputs for a supported sample:
+```
+./scripts/compare_backends.sh ./tests/test_simple_printf.ez
+```
+
+Note: compiled backend is a subset and currently does not support friend calls.
+
+## 5. Explore verbose mode
 Quiet hides environment/build plan; verbose reveals them.
 
-## 5. Next Steps
+## 6. Next Steps
 - Read [[Tour]] for incremental features
 - See [[Friend-Modules]] for native integration details

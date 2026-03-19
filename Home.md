@@ -2,6 +2,22 @@
 
 EZ Language is a simple, extensible programming language with native code integration capabilities.
 
+## Current MVP Status (2026-03-19)
+
+Verified working now:
+- Interpreter path with typed variables (`int`, `float`, `boolean`, `string`, `void`), functions, returns, and unary minus
+- Control flow in interpreter: `if / else if / else`, `while`, C-style `for`, `break`, `continue`
+- Friend modules for `c`, `cpp`, and `python`
+- C backend flow via `--emit-c`, `--build-native`, `--run-native`
+
+Validation snapshot:
+- Test suite: `26 PASSED, 0 FAILED, 1 XFAIL`
+- Backend comparison script: `./scripts/compare_backends.sh` passes on `./tests/test_simple_printf.ez`
+
+Known limitations:
+- C/native backend is a subset and does not compile friend calls
+- `foreach`, classes, and full `try/catch/finally` runtime behavior are incomplete
+
 ## Quick Start
 
 Run your first EZ program:
